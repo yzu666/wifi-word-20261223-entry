@@ -3,6 +3,9 @@
 Draft candidates were weighed for an instant laugh, a vivid picture, and
 economy: snails and glaciers are the obvious slow jokes, so the winner
 needed a fresher image of time itself passing while a page loads.
+
+Entrypoint: running this module validates the entry against the format
+limits and writes it, unchanged, to /output/entry.txt.
 """
 
 import os
